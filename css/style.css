@@ -8038,3 +8038,195 @@ html.js-ready .cust-card-slot[data-reveal].is-revealed {
   letter-spacing: 0.05em;
   color: #dcd8ff;
 }
+
+/* ---------- SHAN PAR SCIENTIFIC MOLECULAR PRELOADER ---------- */
+.sp-preloader {
+  position: fixed;
+  inset: 0;
+  z-index: 999999;
+  display: grid;
+  place-items: center;
+  background: #F9F9FF;
+  overflow: hidden;
+  opacity: 1;
+  transform: scale(1);
+  transition: opacity 0.65s cubic-bezier(0.16, 1, 0.3, 1), transform 0.72s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: opacity, transform;
+}
+
+.sp-preloader.is-exiting {
+  opacity: 0;
+  transform: scale(1.03);
+  pointer-events: none;
+}
+
+.sp-preloader[hidden] {
+  display: none !important;
+}
+
+.sp-preloader-ambient {
+  position: absolute;
+  inset: -12%;
+  background:
+    radial-gradient(48% 48% at 24% 28%, rgba(73, 53, 181, 0.11) 0%, transparent 72%),
+    radial-gradient(46% 46% at 76% 72%, rgba(22, 139, 210, 0.12) 0%, transparent 72%),
+    radial-gradient(62% 62% at 50% 50%, #EEEAFE 0%, #F9F9FF 68%);
+  pointer-events: none;
+  animation: spAmbientDrift 9s ease-in-out infinite alternate;
+}
+
+@keyframes spAmbientDrift {
+  0% { transform: scale(1) translate3d(0, 0, 0); }
+  100% { transform: scale(1.05) translate3d(0, -10px, 0); }
+}
+
+.sp-preloader-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  pointer-events: none;
+}
+
+.sp-preloader-center {
+  position: relative;
+  z-index: 2;
+  padding: 20px;
+}
+
+.sp-preloader-glass {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: clamp(28px, 4.2vw, 44px) clamp(34px, 6vw, 68px);
+  border-radius: 26px;
+  background: rgba(255, 255, 255, 0.62);
+  border: 1px solid rgba(73, 53, 181, 0.12);
+  box-shadow:
+    0 24px 60px -24px rgba(21, 22, 47, 0.14),
+    0 4px 18px -6px rgba(73, 53, 181, 0.08),
+    inset 0 1px 0 rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  animation: spGlassReveal 0.6s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes spGlassReveal {
+  from { opacity: 0; transform: translateY(10px) scale(0.97); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+/* Preserve exact original Shaŋ Par wordmark proportions, weight, tracking & colours */
+.sp-preloader-logo.wordmark {
+  pointer-events: none;
+  transform: none;
+}
+
+.sp-preloader-logo .wm-name {
+  position: relative;
+  display: inline-block;
+  overflow: hidden;
+  padding: 2px 6px;
+  font-size: clamp(2.45rem, 4.8vw, 3.85rem);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.04;
+  animation: spLogoReveal 0.72s cubic-bezier(0.16, 1, 0.3, 1) 0.16s both;
+}
+
+@keyframes spLogoReveal {
+  from { opacity: 0; transform: translateY(6px) scale(0.96); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.sp-preloader-logo .wm-shan {
+  color: #4935B5;
+}
+
+.sp-preloader-logo .wm-par {
+  color: #168BD2;
+}
+
+.sp-logo-sheen {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(108deg, transparent 34%, rgba(255, 255, 255, 0.62) 50%, transparent 66%);
+  transform: translateX(-130%);
+  animation: spLogoSweep 2.4s cubic-bezier(0.4, 0, 0.2, 1) 0.4s infinite;
+  pointer-events: none;
+}
+
+@keyframes spLogoSweep {
+  0%, 15% { transform: translateX(-130%); }
+  65%, 100% { transform: translateX(135%); }
+}
+
+/* Minimal thin purple-to-blue progress indicator */
+.sp-preloader-track {
+  position: relative;
+  width: min(230px, 60vw);
+  height: 2.5px;
+  margin-top: 22px;
+  border-radius: 999px;
+  background: #EEEAFE;
+  overflow: hidden;
+}
+
+.sp-preloader-bar {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #4935B5 0%, #168BD2 100%);
+  transform-origin: left center;
+  transform: scaleX(0.1);
+  transition: transform 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: transform;
+}
+
+.sp-preloader-caption {
+  margin: 14px 0 0;
+  font-family: var(--mono);
+  font-size: 0.68rem;
+  font-weight: 500;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: rgba(21, 22, 47, 0.72);
+  animation: spCaptionReveal 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.28s both;
+}
+
+@keyframes spCaptionReveal {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 540px) {
+  .sp-preloader-glass {
+    padding: 24px 26px;
+    border-radius: 20px;
+  }
+
+  .sp-preloader-caption {
+    font-size: 0.6rem;
+    letter-spacing: 0.18em;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sp-preloader-ambient,
+  .sp-preloader-glass,
+  .sp-preloader-logo .wm-name,
+  .sp-logo-sheen,
+  .sp-preloader-caption {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  .sp-preloader {
+    transition: opacity 0.25s ease !important;
+  }
+}
