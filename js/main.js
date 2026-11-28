@@ -450,4 +450,21 @@
       if (e.key === 'Escape' && !certModal.hidden) closeCert();
     });
   }
+
+  /* ---------- Interactive World Map Flag Pins <-> Country Chips ---------- */
+  var mapStage = $('.cust-map-stage');
+  if (mapStage) {
+    var setHighlight = function (country) {
+      $$('.map-pin, .map-country-chip', mapStage).forEach(function (el) {
+        el.classList.toggle('is-highlighted', !!country && el.getAttribute('data-country') === country);
+      });
+    };
+    $$('.map-pin, .map-country-chip', mapStage).forEach(function (el) {
+      var country = el.getAttribute('data-country');
+      el.addEventListener('mouseenter', function () { setHighlight(country); });
+      el.addEventListener('focus', function () { setHighlight(country); });
+      el.addEventListener('mouseleave', function () { setHighlight(''); });
+      el.addEventListener('blur', function () { setHighlight(''); });
+    });
+  }
 })();
