@@ -95,420 +95,317 @@
     </div>
   </header>
   <main id="main">
+    <!-- 1. INFRASTRUCTURE HERO SPLIT -->
+    <section class="inf-hero">
+      <div class="wrap inf-hero-grid">
+        <div class="inf-hero-copy" data-reveal="fade-left">
+          <p class="ab-kicker"><span></span>Manufacturing &amp; Engineering<span></span></p>
+          <h1>Built for <em>cGMP &amp; Scale</em></h1>
+          <p class="inf-hero-lead">Two dedicated manufacturing facilities in Vadodara — combining Unit I’s 40+ years of mineral synthesis mastery with Unit II’s 11,891 m² FSSC 22000, Schedule M cGMP &amp; ICH Q7A compliant plant at Mujpur.</p>
+          <div class="ql2-hero-pills">
+            <a href="#facilities">Plant I &amp; Plant II ↓</a>
+            <a href="#equipment">Process Machinery ↓</a>
+            <a href="#process-flow">12-Stage Batch Flow ↓</a>
+            <a href="#cleanrooms">Cleanrooms &amp; HVAC ↓</a>
+          </div>
+        </div>
 
-    <section class="page-hero-banner" data-reveal="fade-in">
-      <img src="images/infra.png" alt="Shanpar Infrastructure & Mujpur Plant" class="hero-banner-img" width="2066" height="761">
-    </section>
-
-    <section class="facts-band">
-      <div class="wrap">
-        <dl class="facts" data-reveal="fade-up">
-          <div>
-            <dt>11,891<small>m²</small></dt>
-            <dd>Total site area</dd>
+        <div class="inf-hero-stage" data-reveal="fade-right" data-delay="120">
+          <div class="inf-hero-stack" id="inf-hero-stack">
+            <figure class="inf-photo-main">
+              <img src="images/plant-exterior.jpg" alt="Shanpar Plant II manufacturing complex at Mujpur, Vadodara" width="760" height="480" loading="eager">
+            </figure>
+            <figure class="inf-photo-inset">
+              <img src="images/production.jpg" alt="Stainless steel reaction and synthesis bay" width="340" height="220" loading="eager">
+            </figure>
+            <div class="inf-hero-badge">
+              <strong>11,891 m²</strong>
+              <span>Mujpur cGMP Site</span>
+            </div>
           </div>
-          <div>
-            <dt>4,263<small>m²</small></dt>
-            <dd>Built-up area</dd>
-          </div>
-          <div>
-            <dt>30<small>km</small></dt>
-            <dd>From Vadodara airport</dd>
-          </div>
-          <div>
-            <dt>2016</dt>
-            <dd>In operation since January</dd>
-          </div>
-        </dl>
+        </div>
       </div>
     </section>
 
-    <section class="section">
+    <!-- 2. DUAL-FACILITY INTERACTIVE SWITCHER -->
+    <section class="ab-section inf-fac-sec" id="facilities">
       <div class="wrap">
-        <div class="sec-head">
-          <div data-reveal="fade-left">
-            <p class="kicker">Plant layout</p>
-            <h2>Two floors, one direction of flow</h2>
-          </div>
-          <p data-reveal="fade-right" data-delay="100">The plant is designed for unidirectional material flow, with
-            segregated entries for people and materials. Each floor is zoned by function. Schematic, not to scale.</p>
+        <div class="ab-sec-head" data-reveal="fade-down">
+          <p class="ab-kicker"><span></span>Manufacturing Footprint<span></span></p>
+          <h2>Two Integrated <em>Production Units</em></h2>
+          <p>Switch between our flagship Mujpur cleanroom facility and our Makarpura origins plant.</p>
         </div>
-        <div class="floorplan" data-reveal="fade-up">
-          <div class="fp-floor">
-            <p class="fp-name"><span>First floor</span></p>
-            <div class="fp-zones">
-              <div class="z z-q" style="--w:1.1" data-step="7" tabindex="0">QA</div>
-              <div class="z z-s" style="--w:1.6" data-step="6" tabindex="0">FG store</div>
-              <div class="z z-s" style="--w:1.2" data-step="5" tabindex="0">PM store</div>
-              <div class="z z-u" style="--w:1.1" data-step="4" tabindex="0">
-                <span class="z-title">Utility</span>
-                <span class="z-sub">HVAC · RO · EDI</span>
-              </div>
-              <div class="z z-m" style="--w:2.4" data-step="3" tabindex="0">Reaction area</div>
+
+        <div class="inf-fac-tabs" role="tablist" aria-label="Manufacturing units" data-reveal="fade-up">
+          <button type="button" class="inf-ftab is-active" role="tab" aria-selected="true" data-fac-tab="0">
+            <span>UNIT II · 2015</span> Mujpur Flagship (cGMP &amp; FSSC 22000)
+          </button>
+          <button type="button" class="inf-ftab" role="tab" aria-selected="false" data-fac-tab="1">
+            <span>UNIT I · 1982</span> Makarpura Plant &amp; Corporate HQ
+          </button>
+        </div>
+
+        <div class="inf-fac-stage" data-reveal="fade-up" data-delay="80">
+          <article class="inf-fac-panel is-active" data-fac-pane="0" role="tabpanel">
+            <figure class="inf-fac-img">
+              <img src="images/plant-exterior.jpg" alt="Unit II Mujpur Facility">
+            </figure>
+            <div class="inf-fac-body">
+              <span class="inf-fac-tag">SURVEY NO. 345 · MUJPUR, VADODARA</span>
+              <h3>Greenfield cGMP &amp; ICH Q7A Plant</h3>
+              <p>Commissioned across 11,891 m² near Gambhira Bridge to meet stringent international food-safety and API benchmarks — housing segregated cleanrooms, SS 316 synthesis blocks, and dedicated QC/Microbiology labs.</p>
+              <ul class="inf-fac-specs">
+                <li><strong>11,891 m²</strong><span>Total Site Area</span></li>
+                <li><strong>FSSC 22000</strong><span>Food Safety Certified</span></li>
+                <li><strong>ICH Q7A</strong><span>API Alignment</span></li>
+                <li><strong>SS 316</strong><span>Contact Metallurgy</span></li>
+              </ul>
             </div>
-          </div>
-          <div class="fp-floor">
-            <p class="fp-name"><span>Ground floor</span></p>
-            <div class="fp-zones">
-              <div class="z z-q" style="--w:1.1" data-step="8" tabindex="0">QC</div>
-              <div class="z z-s" style="--w:1.6" data-step="9" tabindex="0">FG store</div>
-              <div class="z z-m" style="--w:3" data-step="2" tabindex="0">Manufacturing area</div>
-              <div class="z z-s" style="--w:1.6" data-step="1" tabindex="0">RM store</div>
+          </article>
+
+          <article class="inf-fac-panel" data-fac-pane="1" role="tabpanel" hidden>
+            <figure class="inf-fac-img">
+              <img src="images/plant%20photot.png" alt="Unit I Makarpura Facility">
+            </figure>
+            <div class="inf-fac-body">
+              <span class="inf-fac-tag">303/5 GIDC · MAKARPURA, VADODARA</span>
+              <h3>Registered Office &amp; Origins Facility</h3>
+              <p>Established in 1982 as a pioneer mineral gluconate plant — serving as Shanpar’s corporate headquarters, specialty mineral synthesis block, and domestic/export coordination centre.</p>
+              <ul class="inf-fac-specs">
+                <li><strong>Est. 1982</strong><span>40+ Yrs Heritage</span></li>
+                <li><strong>16 Families</strong><span>135+ Formulations</span></li>
+                <li><strong>Gujarat FDCA</strong><span>Drug Lic. G/25/2111</span></li>
+                <li><strong>US FDA</strong><span>Registered &amp; Inspected</span></li>
+              </ul>
             </div>
-          </div>
-          <div class="fp-flow" aria-hidden="true">
-            <span class="fp-flow-label"><i class="flow-pulse-dot"></i> Material flow</span>
-            <div class="fp-flow-track"><span class="fp-flow-runner"></span></div>
-          </div>
-          <ul class="fp-key">
-            <li><i class="z-m"></i>Manufacturing</li>
-            <li><i class="z-s"></i>Stores</li>
-            <li><i class="z-q"></i>Quality</li>
-            <li><i class="z-u"></i>Utility (HVAC/RO)</li>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. INTERACTIVE PROCESS EQUIPMENT SHOWCASE -->
+    <section class="ab-section inf-eq-sec" id="equipment">
+      <div class="wrap">
+        <div class="ab-sec-head" data-reveal="fade-down">
+          <p class="ab-kicker"><span></span>Process Machinery<span></span></p>
+          <h2>Precision <em>Unit Operations</em></h2>
+          <p>Hover or select any equipment stage to inspect Shanpar’s stainless-steel processing infrastructure.</p>
+        </div>
+
+        <div class="inf-eq-grid">
+          <ul class="inf-eq-list" data-reveal="fade-left" aria-label="Process equipment stages">
+            <li>
+              <button type="button" class="inf-eq-btn is-active" data-eq-idx="0" data-img="images/production.jpg" data-tag="STAGE 01 · SYNTHESIS" data-title="Glass-Lined &amp; SS 316 Reactors" data-desc="Jacketed reaction vessels engineered for controlled neutralization, chelation, and high-purity mineral salt precipitation with automated temperature monitoring.">
+                <span class="inf-eq-no">01</span>
+                <span class="inf-eq-txt"><strong>Reaction &amp; Synthesis</strong><small>SS 316 &amp; Glass-Lined Reactors</small></span>
+              </button>
+            </li>
+            <li>
+              <button type="button" class="inf-eq-btn" data-eq-idx="1" data-img="images/centrifuge.jpg" data-tag="STAGE 02 · SEPARATION" data-title="High-Speed SS 316 Centrifuges" data-desc="Enclosed top-discharge and bag-lifting centrifuges delivering rapid cake washing and moisture reduction with minimal operator exposure.">
+                <span class="inf-eq-no">02</span>
+                <span class="inf-eq-txt"><strong>Centrifugation</strong><small>Closed Solid-Liquid Separation</small></span>
+              </button>
+            </li>
+            <li>
+              <button type="button" class="inf-eq-btn" data-eq-idx="2" data-img="images/fbd.jpg" data-tag="STAGE 03 · THERMAL DRYING" data-title="Fluid Bed Dryers (FBD)" data-desc="HEPA-filtered heated air fluidisation ensuring uniform moisture control, gentle thermal profile, and zero cross-contamination across sensitive mineral hydrates.">
+                <span class="inf-eq-no">03</span>
+                <span class="inf-eq-txt"><strong>Fluid Bed Drying (FBD)</strong><small>HEPA-Filtered Air Drying</small></span>
+              </button>
+            </li>
+            <li>
+              <button type="button" class="inf-eq-btn" data-eq-idx="3" data-img="images/sifter.jpg" data-tag="STAGE 04 · PARTICLE SIZING" data-title="Vibro Sifters &amp; Multi-Mills" data-desc="Precision mesh vibro-screening and stainless milling delivering tight particle size distribution (PSD) tailored for tablet compression and beverage fortification.">
+                <span class="inf-eq-no">04</span>
+                <span class="inf-eq-txt"><strong>Milling &amp; Vibro Sifting</strong><small>Controlled Mesh &amp; PSD</small></span>
+              </button>
+            </li>
+            <li>
+              <button type="button" class="inf-eq-btn" data-eq-idx="4" data-img="images/hero-blending.jpg" data-tag="STAGE 05 · HOMOGENISATION" data-title="Octagonal &amp; Ribbon Blenders" data-desc="Large-capacity closed blenders guaranteeing uniform elemental assay across multi-ton batches and custom mineral premix formulations.">
+                <span class="inf-eq-no">05</span>
+                <span class="inf-eq-txt"><strong>Homogeneous Blending</strong><small>Batch-to-Batch Uniformity</small></span>
+              </button>
+            </li>
+            <li>
+              <button type="button" class="inf-eq-btn" data-eq-idx="5" data-img="images/hero-corridor.jpg" data-tag="STAGE 06 · CLEANROOM" data-title="Classified Packaging &amp; Airlocks" data-desc="Positive-pressure cleanroom corridors, gowning airlocks, and double-liner HDPE drum/bag packing protecting finished hygroscopic salts.">
+                <span class="inf-eq-no">06</span>
+                <span class="inf-eq-txt"><strong>Cleanroom Packing</strong><small>Classified HEPA Environment</small></span>
+              </button>
+            </li>
           </ul>
+
+          <div class="inf-eq-view" id="inf-eq-view" data-reveal="fade-right" data-delay="100">
+            <figure class="inf-eq-photo">
+              <img id="inf-eq-img" src="images/production.jpg" alt="Glass-Lined &amp; SS 316 Reactors">
+              <span class="inf-eq-pill" id="inf-eq-tag">STAGE 01 · SYNTHESIS</span>
+            </figure>
+            <div class="inf-eq-caption">
+              <h3 id="inf-eq-title">Glass-Lined &amp; SS 316 Reactors</h3>
+              <p id="inf-eq-desc">Jacketed reaction vessels engineered for controlled neutralization, chelation, and high-purity mineral salt precipitation with automated temperature monitoring.</p>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="section process-flow" id="process">
+    <!-- 4. 12-STAGE MANUFACTURING PROCESS FLOW -->
+    <section class="ab-section inf-flow-sec" id="process-flow">
       <div class="wrap">
-        <div class="sec-head">
-          <div data-reveal="fade-left">
-            <p class="kicker">Process</p>
-            <h2>General process flow</h2>
-          </div>
-          <p data-reveal="fade-right" data-delay="100">Every product follows the same twelve controlled stages, from raw
-            material to dispatch. Nothing is packed until QC has approved the batch.</p>
+        <div class="ab-sec-head ql-head-light" data-reveal="fade-down">
+          <p class="ab-kicker"><span></span>Batch Execution<span></span></p>
+          <h2>12-Stage <em>cGMP Process Flow</em></h2>
+          <p>Every formulation moves through a traceable, QC-gated sequence from raw material quarantine to final COA release.</p>
         </div>
-        <ol class="pflow" data-reveal="fade-up">
-          <li data-step="1"><span class="pf-no">01</span>
-            <h3>Raw material</h3>
-            <p>Tested raw material and process water enter the reaction.</p><span class="pf-side pf-in">+ Process
-              water</span>
-          </li>
-          <li data-step="2"><span class="pf-no">02</span>
-            <h3>Reaction</h3>
-            <p>Raw materials react to form the mineral salt in solution.</p>
-          </li>
-          <li data-step="3"><span class="pf-no">03</span>
-            <h3>Filtration</h3>
-            <p>The reaction solution is filtered and the residue rejected.</p><span class="pf-side pf-out">Reject
-              residue</span>
-          </li>
-          <li data-step="4"><span class="pf-no">04</span>
-            <h3>Evaporation</h3>
-            <p>The clear solution is concentrated; water is removed.</p><span class="pf-side pf-out">Water
-              rejects</span>
-          </li>
-          <li data-step="5"><span class="pf-no">05</span>
-            <h3>Crystallisation</h3>
-            <p>The salt crystallises out of the concentrated solution.</p>
-          </li>
-          <li data-step="6"><span class="pf-no">06</span>
-            <h3>Centrifuge</h3>
-            <p>Crystals are separated from the mother liquor.</p>
-          </li>
-          <li data-step="7"><span class="pf-no">07</span>
-            <h3>Drying</h3>
-            <p>Wet cake is dried in a fluid bed dryer.</p>
-          </li>
-          <li data-step="8"><span class="pf-no">08</span>
-            <h3>Milling</h3>
-            <p>Dried material is milled to size.</p>
-          </li>
-          <li data-step="9"><span class="pf-no">09</span>
-            <h3>Homogenisation</h3>
-            <p>The batch is blended to a uniform lot.</p>
-          </li>
-          <li data-step="10"><span class="pf-no">10</span>
-            <h3>Sifting</h3>
-            <p>Powder is sifted to the required mesh.</p>
-          </li>
-          <li data-step="11"><span class="pf-no">11</span>
-            <h3>Packing</h3>
-            <p>Packed after QC approval of the batch.</p><span class="pf-side pf-in">QC approval</span>
-          </li>
-          <li data-step="12"><span class="pf-no">12</span>
-            <h3>Dispatch</h3>
-            <p>Released stock leaves for customers in India and abroad.</p>
-          </li>
+
+        <ol class="inf-flow-grid" data-reveal="fade-up">
+          <li><span>01</span><strong>RM Receipt &amp; QC</strong><small>Sampling &amp; vendor COA check</small></li>
+          <li><span>02</span><strong>Approved Dispensing</strong><small>Calibrated weighing booths</small></li>
+          <li><span>03</span><strong>Reaction &amp; Synthesis</strong><small>Controlled pH &amp; temperature</small></li>
+          <li><span>04</span><strong>Filtration / Centrifuge</strong><small>Closed cake separation</small></li>
+          <li><span>05</span><strong>Purified Water Wash</strong><small>RO+EDI wash cycle</small></li>
+          <li><span>06</span><strong>Fluid Bed Drying</strong><small>HEPA filtered hot air</small></li>
+          <li><span>07</span><strong>Milling &amp; Pulverising</strong><small>Target micronisation</small></li>
+          <li><span>08</span><strong>Vibro Sifting</strong><small>Magnetic trap &amp; mesh check</small></li>
+          <li><span>09</span><strong>Homogenous Blending</strong><small>Composite lot uniformity</small></li>
+          <li><span>10</span><strong>In-Process &amp; FP QC</strong><small>Chemical &amp; micro release</small></li>
+          <li><span>11</span><strong>Cleanroom Packing</strong><small>Food/pharma grade liners</small></li>
+          <li><span>12</span><strong>Batch Release &amp; Export</strong><small>Full COA &amp; traceability</small></li>
         </ol>
       </div>
     </section>
 
-    <section class="section">
+    <!-- 5. CLEANROOMS, HVAC & WAREHOUSING -->
+    <section class="ab-section inf-clean-sec" id="cleanrooms">
       <div class="wrap">
-        <div class="sec-head">
-          <div data-reveal="fade-left">
-            <p class="kicker">Utilities</p>
-            <h2>Purified water system</h2>
+        <div class="inf-clean-grid">
+          <div class="inf-clean-copy" data-reveal="fade-left">
+            <p class="ab-kicker"><span></span>Controlled Environment<span></span></p>
+            <h2>HEPA HVAC &amp; <em>Cleanroom Storage</em></h2>
+            <p>From positive-pressure drying and packing suites to segregated raw-material and finished-goods warehousing, every square metre is engineered for audit readiness.</p>
+            <ul class="inf-clean-list">
+              <li><strong>HEPA Air Handling Units:</strong> Terminal filtration and differential pressure cascades isolating product zones from external air.</li>
+              <li><strong>Gowning &amp; Material Airlocks:</strong> Dedicated personnel change rooms (<em>gowning.jpg</em>) and pass-through transfer hatches.</li>
+              <li><strong>Segregated Warehousing:</strong> Racked quarantine, approved RM, and finished-goods bays with batch barcode traceability.</li>
+              <li><strong>Steam Boilers &amp; Chilling:</strong> Dedicated thermal and chilled-water utilities supporting round-the-clock synthesis.</li>
+            </ul>
           </div>
-          <p data-reveal="fade-right" data-delay="100">Bore-well water, tested and accepted, is purified through RO-1,
-            HSRO and EDI. The HSRO, HSEDI and distribution loop are sanitised by hot-water circulation.</p>
-        </div>
 
-        <div class="water" role="img"
-          aria-label="Bore-well water at 5,000 litres per hour passes through RO-1, HSRO and EDI to give 2.0 cubic metres per hour of purified water, stored in a 2,000 litre tank and circulated through an SS 316 loop to user points and back."
-          data-reveal="fade-up">
-          <div class="w-node w-source"><span class="w-val">5,000<small>L/hr</small></span><span class="w-name">Bore
-              well</span></div>
-          <div class="w-pipe"></div>
-          <div class="w-node w-stage"><span class="w-name">RO-1</span><span class="w-sub">Reverse osmosis</span></div>
-          <div class="w-pipe"></div>
-          <div class="w-node w-stage"><span class="w-name">HSRO</span><span class="w-sub">Hot-sanitisable RO</span>
+          <div class="inf-clean-photos" data-reveal="fade-right" data-delay="120">
+            <figure class="inf-cp-card">
+              <img src="images/hero-warehouse.jpg" alt="Segregated finished goods warehouse">
+              <figcaption>Segregated Finished Goods &amp; Quarantine Warehousing</figcaption>
+            </figure>
+            <figure class="inf-cp-card">
+              <img src="images/gowning.jpg" alt="Cleanroom gowning discipline">
+              <figcaption>cGMP Cleanroom Gowning &amp; Airlock Discipline</figcaption>
+            </figure>
           </div>
-          <div class="w-pipe"></div>
-          <div class="w-node w-stage"><span class="w-name">EDI</span><span class="w-sub">Electrodeionisation</span>
-          </div>
-          <div class="w-pipe"></div>
-          <div class="w-node w-out"><span class="w-val">2.0<small>m³/hr</small></span><span class="w-name">Purified
-              water</span></div>
-          <div class="w-pipe"></div>
-          <div class="w-node w-tank"><span class="w-val">2,000<small>L</small></span><span class="w-name">Distribution
-              tank</span></div>
-          <div class="w-loop"><span>SS 316 loop to user points</span></div>
-        </div>
-        <div class="utils">
-          <article data-reveal="zoom-in" data-delay="100"><span class="u-val">250<small>kVA</small></span>
-            <h3>Power</h3>
-            <p>HT connection from the GEB grid, with a continuous process industry licence for uninterrupted supply from
-              Gujarat State.</p>
-          </article>
-          <article data-reveal="zoom-in" data-delay="200"><span class="u-val">2 × 2,000<small>kg/hr</small></span>
-            <h3>Boilers</h3>
-            <p>Two boilers. Steam is used for indirect heating.</p>
-          </article>
-          <article data-reveal="zoom-in" data-delay="300"><span class="u-val">100<small>CFM</small></span>
-            <h3>Air compressor</h3>
-            <p>7 kg/cm² with 5 micron filters. Compressed air drives pneumatic operations and utilities.</p>
-          </article>
-          <article data-reveal="zoom-in" data-delay="400"><span class="u-val">2,000<small>L</small></span>
-            <h3>Water storage</h3>
-            <p>Distribution tank at room temperature with an SS 316 loop to user points and back.</p>
-          </article>
         </div>
       </div>
     </section>
 
-    <section class="section air">
+    <!-- 6. REQUEST A QUOTE CTA BANNER -->
+    <section class="cta-quote-sec" data-reveal="fade-up">
       <div class="wrap">
-        <div class="sec-head">
-          <div data-reveal="fade-left">
-            <p class="kicker">Air handling</p>
-            <h2>Clean air where the product is open</h2>
-          </div>
-          <p data-reveal="fade-right" data-delay="100">Each area where product is exposed has its own filtered air
-            system.</p>
-        </div>
-        <div class="air-table" data-reveal="fade-up">
-          <div class="at-row at-head"><span>Area</span><span>System</span><span>Terminal filter</span></div>
-          <div class="at-row"><span>Centrifuge and dryer area</span><span>AHU</span><span class="hepa">HEPA</span></div>
-          <div class="at-row"><span>Blending and packing area</span><span>HVAC</span><span class="hepa">HEPA</span>
-          </div>
-          <div class="at-row"><span>Sampling and dispensing rooms</span><span>RLAF (reverse laminar air
-              flow)</span><span>—</span></div>
-          <div class="at-row"><span>Microbiology laboratory</span><span>HVAC, bio safety cabinet and LAF</span><span
-              class="hepa">HEPA</span></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="wrap">
-        <div class="sec-head">
-          <div data-reveal="fade-left">
-            <p class="kicker">On the shop floor</p>
-            <h2>Equipment and clean areas</h2>
-          </div>
-          <p data-reveal="fade-right" data-delay="100">Photographed at Plant II.</p>
-        </div>
-        <div class="gallery" data-reveal="fade-in">
-          <figure><img src="images/production.jpg" alt="Reaction and charging area" loading="lazy">
-            <figcaption>Reaction and charging area</figcaption>
-          </figure>
-          <figure><img src="images/centrifuge.jpg" alt="Centrifuge" loading="lazy">
-            <figcaption>Centrifuge</figcaption>
-          </figure>
-          <figure><img src="images/fbd.jpg" alt="Fluid bed dryer" loading="lazy">
-            <figcaption>Fluid bed dryer</figcaption>
-          </figure>
-          <figure><img src="images/sifter.jpg" alt="Vibro sifter" loading="lazy">
-            <figcaption>Vibro sifter</figcaption>
-          </figure>
-          <figure><img src="images/hero-blending.jpg" alt="Blending room" loading="lazy">
-            <figcaption>Blending room</figcaption>
-          </figure>
-          <figure><img src="images/hero-sifting.jpg" alt="Sifting room" loading="lazy">
-            <figcaption>Sifting room</figcaption>
-          </figure>
-          <figure><img src="images/gowning.jpg" alt="Gowning room" loading="lazy">
-            <figcaption>Gowning room</figcaption>
-          </figure>
-          <figure><img src="images/hero-corridor.jpg" alt="Clean corridor" loading="lazy">
-            <figcaption>Clean corridor</figcaption>
-          </figure>
-          <figure><img src="images/hero-warehouse.jpg" alt="Raw material warehouse" loading="lazy">
-            <figcaption>Raw material warehouse</figcaption>
-          </figure>
-        </div>
-      </div>
-    </section>
-
-    <section class="section ehs">
-      <div class="wrap">
-        <div class="sec-head">
-          <div data-reveal="fade-left">
-            <p class="kicker">Environment, health &amp; safety</p>
-            <h2>Monitored, measured, drilled</h2>
-          </div>
-          <p data-reveal="fade-right" data-delay="100">We follow GPCB, EICL and NECL regulations and monitor our
-            emissions, effluent and workplace continuously.</p>
-        </div>
-        <ul class="ehs-grid">
-          <li data-reveal="zoom-in" data-delay="50">
-            <h3>Stack monitoring</h3>
-            <p>At the scrubber and boiler.</p>
-          </li>
-          <li data-reveal="zoom-in" data-delay="100">
-            <h3>Air monitoring</h3>
-            <p>Ambient and workplace air.</p>
-          </li>
-          <li data-reveal="zoom-in" data-delay="150">
-            <h3>Noise monitoring</h3>
-            <p>Across the plant.</p>
-          </li>
-          <li data-reveal="zoom-in" data-delay="200">
-            <h3>ETP water analysis</h3>
-            <p>Effluent treatment plant water is tested.</p>
-          </li>
-          <li data-reveal="zoom-in" data-delay="250">
-            <h3>Equipment safety testing</h3>
-            <p>For safety at the workplace.</p>
-          </li>
-          <li data-reveal="zoom-in" data-delay="300">
-            <h3>Fire safety</h3>
-            <p>Extinguishers placed where required, with an emergency alarm system.</p>
-          </li>
-          <li data-reveal="zoom-in" data-delay="350">
-            <h3>Mock drills</h3>
-            <p>Fire and emergency mock drill training.</p>
-          </li>
-          <li data-reveal="zoom-in" data-delay="400">
-            <h3>Pollution-free setting</h3>
-            <p>The plant sits in pollution-free surroundings.</p>
-          </li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="section units">
-      <div class="wrap">
-        <div class="sec-head">
-          <div data-reveal="fade-left">
-            <p class="kicker">Locations</p>
-            <h2>Two manufacturing units</h2>
-          </div>
-          <p data-reveal="fade-right" data-delay="100">Both units are in Vadodara district, Gujarat.</p>
-        </div>
-        <div class="unit-cards">
-          <article data-reveal="zoom-in" data-delay="100">
-            <p class="label">Unit I · Est. 1982</p>
-            <h3>Makarpura</h3>
-            <p>Corporate office and manufacturing facility.<br>303/5, GIDC Estate, Makarpura, Vadodara 390 010</p>
-          </article>
-          <article data-reveal="zoom-in" data-delay="200">
-            <p class="label">Unit II · Est. 2015</p>
-            <h3>Mujpur</h3>
-            <p>Main manufacturing plant, 11,891 m² site.<br>Survey No. 345, Nr. Gambhira Bridge, Village Mujpur, Ta.
-              Padra, Dist. Vadodara 391 440</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="cta">
-      <div class="wrap cta-inner">
-        <h2 data-reveal="fade-left">Tell us the product, grade and quantity.</h2>
-        <div class="cta-side" data-reveal="fade-right" data-delay="100">
-          <p>Our sales team will get back to you with specifications and pricing.</p>
-          <dl>
-            <div>
-              <dt>Email</dt>
-              <dd>info@shanpar.com</dd>
+        <div class="cta-quote-card">
+          <div class="cta-quote-sheen" aria-hidden="true"></div>
+          <div class="cta-quote-grid">
+            <div class="cta-quote-art-space" aria-hidden="true"></div>
+            <div class="cta-quote-copy" data-reveal="fade-left" data-delay="100">
+              <p class="cta-quote-kicker"><span></span>Request a Quote<span></span></p>
+              <h2>Tell Us Your Product, <span>Grade and Quantity.</span></h2>
             </div>
-            <div>
-              <dt>Phone</dt>
-              <dd>+91 265 263 8973</dd>
+            <div class="cta-quote-contacts" data-reveal="fade-down" data-delay="200" aria-label="Sales contact details">
+              <a href="mailto:info@shanpar.com" class="cta-contact-item">
+                <span class="cta-contact-ico" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+                </span>
+                <span class="cta-contact-val">info@shanpar.com</span>
+              </a>
+              <a href="tel:+912652638973" class="cta-contact-item">
+                <span class="cta-contact-ico" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                </span>
+                <span class="cta-contact-val mono">+91 265 263 8973</span>
+              </a>
+              <a href="tel:+14105315671" class="cta-contact-item">
+                <span class="cta-contact-ico" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                </span>
+                <span class="cta-contact-val mono">+1 410 531 5671 <small>(USA)</small></span>
+              </a>
             </div>
-            <div>
-              <dt>USA</dt>
-              <dd>+1 410 531 5671</dd>
+            <div class="cta-quote-actions" data-reveal="fade-right" data-delay="280">
+              <a href="contact.html" class="cta-quote-btn">Request a Quote <span aria-hidden="true">→</span></a>
             </div>
-          </dl>
-          <a href="contact.html" class="btn btn-white">Send an enquiry <span aria-hidden="true">→</span></a>
+          </div>
         </div>
       </div>
-    </section>
-    <a href="contact.html" class="btn btn-white">Send an enquiry <span aria-hidden="true">→</span></a>
-    </div>
-    </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="wrap">
-      <div class="footer-top" data-reveal="fade-up">
-        <div class="footer-brand">
-          <a href="index.html" class="wordmark">
-            <span class="wm-name"><span class="wm-shan">Shaŋ</span> <span class="wm-par">Par</span></span>
-            <span class="wm-tag">FSSC 22000 &amp; cGMP Certified</span>
-          </a>
-          <p>Shanpar Industries Pvt. Ltd.<br>Manufacturer of fine chemicals since 1982</p>
-          <p class="footer-mail">info@shanpar.com<br><span class="mono">+91 265 263 8973</span></p>
+<footer class="site-footer site-footer-theme">
+  <div class="footer-glow" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="footer-top" data-reveal="fade-up">
+      <div class="footer-brand">
+        <a href="index.html" class="wordmark">
+          <span class="wm-name"><span class="wm-shan">Shaŋ</span> <span class="wm-par">Par</span></span>
+          <span class="wm-tag">FSSC 22000 &amp; cGMP Certified</span>
+        </a>
+        <p>Shanpar Industries Pvt. Ltd.<br>Manufacturer of fine chemicals, APIs &amp; mineral fortifiers since 1982.</p>
+        <div class="footer-direct">
+          <a href="mailto:info@shanpar.com" class="footer-mail">info@shanpar.com</a>
+          <a href="tel:+912652638973" class="footer-phone mono">+91 265 263 8973</a>
         </div>
-        <div class="footer-links">
-          <h3>Company</h3>
-          <ul>
-            <li><a href="about.html">About us</a></li>
-            <li><a href="infrastructure.html">Infrastructure</a></li>
-            <li><a href="quality.html">Quality</a></li>
-            <li><a href="contact.html">Contact</a></li>
-          </ul>
-        </div>
-        <div class="footer-links">
-          <h3>Products</h3>
-          <ul>
-            <li><a href="products/mineral-premixes.html">Mineral Premixes</a></li>
-            <li><a href="products/citrates.html">Citrates</a></li>
-            <li><a href="products/gluconates.html">Gluconates</a></li>
-            <li><a href="products/aspartates.html">Aspartates</a></li>
-            <li><a href="products/edetates.html">Edetates</a></li>
-            <li><a href="products/glycinates-chelates.html">Glycinates &amp; Chelates</a></li>
-            <li><a href="products/lactates.html">Lactates</a></li>
-            <li><a href="products/fumarates.html">Fumarates</a></li>
-            <li><a href="products.html">All products →</a></li>
-          </ul>
-        </div>
-        <address>
-          <h3>Regd. office &amp; Plant I</h3>
-          303/5, GIDC Estate, Makarpura<br>P.B. Box 777, Vadodara 390 010<br>Gujarat, India
-          <h3 class="mt">Plant II</h3>
-          Survey No. 345, Nr. Gambhira Bridge<br>Village Mujpur, Ta. Padra<br>Dist. Vadodara 391 440
-        </address>
-        <address>
-          <h3>Mumbai office</h3>
-          9, Sadhana, Nanda Patkar Marg<br>Vile Parle (E), Mumbai 400 057<br><span class="mono">+91 22 2610 4226</span>
-          <h3 class="mt">USA distributor</h3>
-          Canton Chem, Inc., 6310, Kerne Ct.<br>Clarksville, MD 21029, USA<br><span class="mono">+1 410 531 5671</span>
-        </address>
       </div>
-      <div class="footer-bottom">
-        <p>© 2026 Shanpar Industries Pvt. Ltd.</p>
-        <p>FSSC 22000 · cGMP · Halal · Kosher · US FDA registered</p>
+      <div class="footer-links">
+        <h3>Company</h3>
+        <ul>
+          <li><a href="about.html">About us</a></li>
+          <li><a href="infrastructure.html">Infrastructure</a></li>
+          <li><a href="quality.html">Quality</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
       </div>
+      <div class="footer-links">
+        <h3>Products</h3>
+        <ul>
+          <li><a href="products/mineral-premixes.html">Mineral Premixes</a></li>
+          <li><a href="products/citrates.html">Citrates</a></li>
+          <li><a href="products/gluconates.html">Gluconates</a></li>
+          <li><a href="products/aspartates.html">Aspartates</a></li>
+          <li><a href="products/edetates.html">Edetates</a></li>
+          <li><a href="products/glycinates-chelates.html">Glycinates &amp; Chelates</a></li>
+          <li><a href="products/lactates.html">Lactates</a></li>
+          <li><a href="products/fumarates.html">Fumarates</a></li>
+          <li><a href="products.html">All products →</a></li>
+        </ul>
+      </div>
+      <address class="footer-office">
+        <h3>Regd. office &amp; Plant I</h3>
+        303/5, GIDC Estate, Makarpura<br>P.B. Box 777, Vadodara 390 010<br>Gujarat, India
+        <h3 class="mt">Plant II</h3>
+        Survey No. 345, Nr. Gambhira Bridge<br>Village Mujpur, Ta. Padra<br>Dist. Vadodara 391 440
+      </address>
+      <address class="footer-office">
+        <h3>Mumbai office</h3>
+        9, Sadhana, Nanda Patkar Marg<br>Vile Parle (E), Mumbai 400 057<br><span class="mono">+91 22 2610 4226</span>
+        <h3 class="mt">USA distributor</h3>
+        Canton Chem, Inc., 6310, Kerne Ct.<br>Clarksville, MD 21029, USA<br><span class="mono">+1 410 531 5671</span>
+      </address>
     </div>
-  </footer>
-  <script src="js/main.js"></script>
-</body>
+    <div class="footer-bottom" data-reveal="fade-in" data-delay="100">
+      <p>© 2026 Shanpar Industries Pvt. Ltd. All rights reserved.</p>
+      <ul class="footer-badges" aria-label="Certifications">
+        <li>FSSC 22000</li>
+        <li>cGMP</li>
+        <li>Halal</li>
+        <li>Kosher</li>
+        <li>US FDA Registered and Inspected</li>
+      </ul>
+    </div>
+  </div>
+</footer>
 
+<script src="js/main.js"></script>
+</body>
 </html>
