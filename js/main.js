@@ -724,18 +724,19 @@
     });
   }
 
-  /* ---------- Request a Quote CTA 3D Hover Tilt ---------- */
+  /* ---------- Request a Quote CTA & About Cards 3D Hover Tilt ---------- */
   if (!reduceMotion) {
-    $$('.cta-quote-card').forEach(function (card) {
+    $$('.cta-quote-card, .ab-corp-stage, .ab-std-card, .ab-reach-card, .ab-heritage-card, .ab-fnd-card, #ab-leader-dossier').forEach(function (card) {
+      var isCta = card.classList.contains('cta-quote-card');
       card.addEventListener('mousemove', function (e) {
         var r = card.getBoundingClientRect();
         var px = (e.clientX - r.left) / r.width - 0.5;
         var py = (e.clientY - r.top) / r.height - 0.5;
-        card.classList.add('is-tilting');
+        if (isCta) card.classList.add('is-tilting');
         card.style.setProperty('--mx', ((px + 0.5) * 100).toFixed(1) + '%');
         card.style.setProperty('--my', ((py + 0.5) * 100).toFixed(1) + '%');
         card.style.transform =
-          'perspective(1200px) rotateX(' + (-py * 8).toFixed(2) + 'deg) rotateY(' + (px * 10).toFixed(2) + 'deg) translateY(-6px) scale(1.012)';
+          'perspective(1200px) rotateX(' + (-py * (isCta ? 8 : 5.5)).toFixed(2) + 'deg) rotateY(' + (px * (isCta ? 10 : 7)).toFixed(2) + 'deg) translateY(-5px) scale(1.01)';
       });
       card.addEventListener('mouseleave', function () {
         card.classList.remove('is-tilting');
